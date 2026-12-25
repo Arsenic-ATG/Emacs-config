@@ -14,7 +14,10 @@ I personally use [[https://github.com/d12frosted/homebrew-emacs-plus][emacs-plus
 ** Requirements
 
 - [[https://www.gnu.org/software/emacs/download.html][GNU Emacs]] (version >= 27) ( tested on GNU Emacs 29.0.60 )
-- (optional) [[https://github.com/tonsky/FiraCode][FIra code font]] : you may change font to your preferred one ( see [[./elisp/init-font.el][./elisp/init-font.el]] )
+- [[https://github.com/tonsky/FiraCode][Fira Code]] for the default and fixed-pitch faces
+- [[https://github.com/google/fonts/tree/main/ofl/cantarell][Cantarell]] for the variable-pitch face and Org headings
+
+To use other fonts, change the face settings in [[./elisp/init-font.el][init-font.el]]. Org headings also set their font explicitly in [[./elisp/init-org.el][init-org.el]].
 
 ** Repository structure
 
